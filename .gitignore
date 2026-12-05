@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Datasets and model weights are not distributed: only the empty folders and their READMEs are
+# (obtain the files from their sources, see README.md, data/README.md and models/README.md).
+/data/*/*
+!/data/*/.gitkeep
+/data/*_s42/
+/models/*/*
+!/models/*/.gitkeep
+
+# Per-run evaluation results: embeddings, error pairs and plots that name or show dataset images.
+# Only the aggregated results of the study and of the surveys are published.
+/results/*
+!/results/generated_images_study/
+!/results/human_survey/
+!/results/revision_controls/
+/results/**/*_log.txt
+/results/generated_images_study/*.txt
+/results/revision_controls/FEI_HPID_seed42.csv
+
+# Code not used by the published analyses
+/src/11_generate_seed42.py
+/src/remove_images_by_suffix.py
+/src/All_four_use_flip_averaging.txt
+
+# Human surveys: the known-person grid and the forms are not published
+# (the grid shows a public figure; the forms contain the survey's edit link)
+/surveys/images/known_person_grid.png
+/surveys/*.pdf
+
+# Third-party papers
+/Arc2Face.pdf
+/2308.05441v1.pdf
+
+# Internal notes, drafts and working files
+/configuration.txt
+/readme.txt
+/readme_*.txt
+/backup/
+/publication/
+/figures/
+/1777572186016.jpeg
+
+# Paper: only the LaTeX source, figures, bibliography and the compiled PDFs are published
+/paper/*.aux
+/paper/*.bbl
+/paper/*.blg
+/paper/*.fdb_latexmk
+/paper/*.fls
+/paper/*.log
+/paper/*.out
+/paper/*.synctex.gz
+/paper/supplementary.tex
+/paper/IEEETransactions_LaTeX/
+/paper/Information for Authors*
+/paper/Peer Review Report*

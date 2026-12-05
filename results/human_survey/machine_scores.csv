@@ -1,0 +1,11 @@
+survey,model,model_id,threshold,real_vs_generated_mean,real_vs_generated_min,real_vs_generated_max,generated_pairs_mean,generated_pairs_min,real_vs_generated_accepted,all_pairs_accepted,all_pairs,all_same_person
+known_person,insightface,insightface-r100-glint360k-flip,0.366,0.748279,0.718484,0.801185,0.807454,0.711497,9,45,45,True
+known_person,curricularface,curricularface-ir101-flip,0.363,0.713286,0.655456,0.768032,0.804102,0.719399,9,45,45,True
+known_person,uniface,uniface-r50-casiawebface-flip,0.482,0.557796,0.492302,0.607439,0.736554,0.652761,9,45,45,True
+known_person,glint360k,tface-ir101-glint360k-flip,0.362,0.755042,0.741681,0.787345,0.819527,0.742167,9,45,45,True
+known_person,arc2face,arc2face-arcface-r100-webface42m-flip,0.318,0.729819,0.695789,0.782538,0.797404,0.678186,9,45,45,True
+unknown_person,insightface,insightface-r100-glint360k-flip,0.366,0.640161,0.559152,0.701868,0.757877,0.655699,9,45,45,True
+unknown_person,curricularface,curricularface-ir101-flip,0.363,0.61371,0.559763,0.683049,0.754482,0.682963,9,45,45,True
+unknown_person,uniface,uniface-r50-casiawebface-flip,0.482,0.579729,0.535406,0.624859,0.726714,0.595538,9,45,45,True
+unknown_person,glint360k,tface-ir101-glint360k-flip,0.362,0.659106,0.60379,0.712936,0.765267,0.681633,9,45,45,True
+unknown_person,arc2face,arc2face-arcface-r100-webface42m-flip,0.318,0.635251,0.570715,0.687171,0.756743,0.680379,9,45,45,True

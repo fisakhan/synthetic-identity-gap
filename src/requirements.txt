@@ -1,0 +1,10 @@
+# Versions of the 'evaluation' virtualenv the code was tested with (Python 3.12).
+insightface==0.7.3
+onnxruntime-gpu==1.25.1
+torch==2.11.0
+numpy==2.4.4
+opencv-python==4.13.0.92
+scikit-learn==1.8.0
+scipy==1.17.1
+matplotlib==3.10.9
+tqdm==4.67.3

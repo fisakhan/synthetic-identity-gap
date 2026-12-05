@@ -1,0 +1,101 @@
+base,model,model_id,gallery,num_identities,num_probes,rank1_accuracy
+FEI,insightface,insightface-r100-glint360k-flip,source image,199,2388,1
+FEI,insightface,insightface-r100-glint360k-flip,1 generated image,199,2388,1
+FEI,insightface,insightface-r100-glint360k-flip,13 generated images,199,2388,1
+FEI,insightface,insightface-r100-glint360k-flip,source + 13 generated,199,2388,1
+FEI,curricularface,curricularface-ir101-flip,source image,199,2388,1
+FEI,curricularface,curricularface-ir101-flip,1 generated image,199,2388,1
+FEI,curricularface,curricularface-ir101-flip,13 generated images,199,2388,1
+FEI,curricularface,curricularface-ir101-flip,source + 13 generated,199,2388,1
+FEI,uniface,uniface-r50-casiawebface-flip,source image,199,2388,1
+FEI,uniface,uniface-r50-casiawebface-flip,1 generated image,199,2388,1
+FEI,uniface,uniface-r50-casiawebface-flip,13 generated images,199,2388,1
+FEI,uniface,uniface-r50-casiawebface-flip,source + 13 generated,199,2388,1
+FEI,glint360k,tface-ir101-glint360k-flip,source image,199,2388,1
+FEI,glint360k,tface-ir101-glint360k-flip,1 generated image,199,2388,1
+FEI,glint360k,tface-ir101-glint360k-flip,13 generated images,199,2388,1
+FEI,glint360k,tface-ir101-glint360k-flip,source + 13 generated,199,2388,1
+FEI,arc2face,arc2face-arcface-r100-webface42m-flip,source image,199,2388,1
+FEI,arc2face,arc2face-arcface-r100-webface42m-flip,1 generated image,199,2388,1
+FEI,arc2face,arc2face-arcface-r100-webface42m-flip,13 generated images,199,2388,1
+FEI,arc2face,arc2face-arcface-r100-webface42m-flip,source + 13 generated,199,2388,1
+HPID,insightface,insightface-r100-glint360k-flip,source image,15,2772,0.998918
+HPID,insightface,insightface-r100-glint360k-flip,1 generated image,15,2772,0.997475
+HPID,insightface,insightface-r100-glint360k-flip,13 generated images,15,2772,0.997835
+HPID,insightface,insightface-r100-glint360k-flip,source + 13 generated,15,2772,0.998196
+HPID,curricularface,curricularface-ir101-flip,source image,15,2772,0.994228
+HPID,curricularface,curricularface-ir101-flip,1 generated image,15,2772,0.993506
+HPID,curricularface,curricularface-ir101-flip,13 generated images,15,2772,0.994589
+HPID,curricularface,curricularface-ir101-flip,source + 13 generated,15,2772,0.994589
+HPID,uniface,uniface-r50-casiawebface-flip,source image,15,2772,0.991342
+HPID,uniface,uniface-r50-casiawebface-flip,1 generated image,15,2772,0.986652
+HPID,uniface,uniface-r50-casiawebface-flip,13 generated images,15,2772,0.991342
+HPID,uniface,uniface-r50-casiawebface-flip,source + 13 generated,15,2772,0.991342
+HPID,glint360k,tface-ir101-glint360k-flip,source image,15,2772,0.998557
+HPID,glint360k,tface-ir101-glint360k-flip,1 generated image,15,2772,0.997835
+HPID,glint360k,tface-ir101-glint360k-flip,13 generated images,15,2772,0.998196
+HPID,glint360k,tface-ir101-glint360k-flip,source + 13 generated,15,2772,0.998196
+HPID,arc2face,arc2face-arcface-r100-webface42m-flip,source image,15,2772,0.999278
+HPID,arc2face,arc2face-arcface-r100-webface42m-flip,1 generated image,15,2772,0.998918
+HPID,arc2face,arc2face-arcface-r100-webface42m-flip,13 generated images,15,2772,0.999278
+HPID,arc2face,arc2face-arcface-r100-webface42m-flip,source + 13 generated,15,2772,0.999278
+MUCT,insightface,insightface-r100-glint360k-flip,source image,274,3481,1
+MUCT,insightface,insightface-r100-glint360k-flip,1 generated image,274,3481,1
+MUCT,insightface,insightface-r100-glint360k-flip,13 generated images,274,3481,1
+MUCT,insightface,insightface-r100-glint360k-flip,source + 13 generated,274,3481,1
+MUCT,curricularface,curricularface-ir101-flip,source image,274,3481,1
+MUCT,curricularface,curricularface-ir101-flip,1 generated image,274,3481,1
+MUCT,curricularface,curricularface-ir101-flip,13 generated images,274,3481,1
+MUCT,curricularface,curricularface-ir101-flip,source + 13 generated,274,3481,1
+MUCT,uniface,uniface-r50-casiawebface-flip,source image,274,3481,1
+MUCT,uniface,uniface-r50-casiawebface-flip,1 generated image,274,3481,1
+MUCT,uniface,uniface-r50-casiawebface-flip,13 generated images,274,3481,1
+MUCT,uniface,uniface-r50-casiawebface-flip,source + 13 generated,274,3481,1
+MUCT,glint360k,tface-ir101-glint360k-flip,source image,274,3481,1
+MUCT,glint360k,tface-ir101-glint360k-flip,1 generated image,274,3481,1
+MUCT,glint360k,tface-ir101-glint360k-flip,13 generated images,274,3481,1
+MUCT,glint360k,tface-ir101-glint360k-flip,source + 13 generated,274,3481,1
+MUCT,arc2face,arc2face-arcface-r100-webface42m-flip,source image,274,3481,1
+MUCT,arc2face,arc2face-arcface-r100-webface42m-flip,1 generated image,274,3481,1
+MUCT,arc2face,arc2face-arcface-r100-webface42m-flip,13 generated images,274,3481,1
+MUCT,arc2face,arc2face-arcface-r100-webface42m-flip,source + 13 generated,274,3481,1
+CFPW,insightface,insightface-r100-glint360k-flip,source image,500,6500,0.992154
+CFPW,insightface,insightface-r100-glint360k-flip,1 generated image,500,6500,0.987692
+CFPW,insightface,insightface-r100-glint360k-flip,13 generated images,500,6500,0.989538
+CFPW,insightface,insightface-r100-glint360k-flip,source + 13 generated,500,6500,0.989846
+CFPW,curricularface,curricularface-ir101-flip,source image,500,6500,0.985692
+CFPW,curricularface,curricularface-ir101-flip,1 generated image,500,6500,0.974923
+CFPW,curricularface,curricularface-ir101-flip,13 generated images,500,6500,0.980154
+CFPW,curricularface,curricularface-ir101-flip,source + 13 generated,500,6500,0.980462
+CFPW,uniface,uniface-r50-casiawebface-flip,source image,500,6500,0.963077
+CFPW,uniface,uniface-r50-casiawebface-flip,1 generated image,500,6500,0.943077
+CFPW,uniface,uniface-r50-casiawebface-flip,13 generated images,500,6500,0.962769
+CFPW,uniface,uniface-r50-casiawebface-flip,source + 13 generated,500,6500,0.963692
+CFPW,glint360k,tface-ir101-glint360k-flip,source image,500,6500,0.993846
+CFPW,glint360k,tface-ir101-glint360k-flip,1 generated image,500,6500,0.990615
+CFPW,glint360k,tface-ir101-glint360k-flip,13 generated images,500,6500,0.991385
+CFPW,glint360k,tface-ir101-glint360k-flip,source + 13 generated,500,6500,0.991692
+CFPW,arc2face,arc2face-arcface-r100-webface42m-flip,source image,500,6500,0.994
+CFPW,arc2face,arc2face-arcface-r100-webface42m-flip,1 generated image,500,6500,0.989538
+CFPW,arc2face,arc2face-arcface-r100-webface42m-flip,13 generated images,500,6500,0.990923
+CFPW,arc2face,arc2face-arcface-r100-webface42m-flip,source + 13 generated,500,6500,0.991385
+NCKU,insightface,insightface-r100-glint360k-flip,source image,90,6533,1
+NCKU,insightface,insightface-r100-glint360k-flip,1 generated image,90,6533,0.998622
+NCKU,insightface,insightface-r100-glint360k-flip,13 generated images,90,6533,1
+NCKU,insightface,insightface-r100-glint360k-flip,source + 13 generated,90,6533,1
+NCKU,curricularface,curricularface-ir101-flip,source image,90,6533,0.992959
+NCKU,curricularface,curricularface-ir101-flip,1 generated image,90,6533,0.986377
+NCKU,curricularface,curricularface-ir101-flip,13 generated images,90,6533,0.991275
+NCKU,curricularface,curricularface-ir101-flip,source + 13 generated,90,6533,0.991734
+NCKU,uniface,uniface-r50-casiawebface-flip,source image,90,6533,0.995714
+NCKU,uniface,uniface-r50-casiawebface-flip,1 generated image,90,6533,0.968927
+NCKU,uniface,uniface-r50-casiawebface-flip,13 generated images,90,6533,0.984387
+NCKU,uniface,uniface-r50-casiawebface-flip,source + 13 generated,90,6533,0.986377
+NCKU,glint360k,tface-ir101-glint360k-flip,source image,90,6533,1
+NCKU,glint360k,tface-ir101-glint360k-flip,1 generated image,90,6533,1
+NCKU,glint360k,tface-ir101-glint360k-flip,13 generated images,90,6533,1
+NCKU,glint360k,tface-ir101-glint360k-flip,source + 13 generated,90,6533,1
+NCKU,arc2face,arc2face-arcface-r100-webface42m-flip,source image,90,6533,1
+NCKU,arc2face,arc2face-arcface-r100-webface42m-flip,1 generated image,90,6533,0.999847
+NCKU,arc2face,arc2face-arcface-r100-webface42m-flip,13 generated images,90,6533,1
+NCKU,arc2face,arc2face-arcface-r100-webface42m-flip,source + 13 generated,90,6533,1

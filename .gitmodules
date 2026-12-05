@@ -1,0 +1,3 @@
+[submodule "src/CurricularFace"]
+	path = src/CurricularFace
+	url = https://github.com/HuangYG123/CurricularFace.git
