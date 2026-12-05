@@ -205,7 +205,7 @@ def plot_grids(grids: dict, path: Path) -> None:
         ax.set_title(f"{SURVEYS[survey]} survey", fontsize=11)
         ax.axis("off")
     fig.tight_layout()
-    fig.savefig(path, dpi=150)
+    fig.savefig(path, dpi=300)
     plt.close(fig)
     logger.info("Wrote %s", path)
 
