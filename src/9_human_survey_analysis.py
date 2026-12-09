@@ -48,7 +48,7 @@ logger = logging.getLogger(__name__)
 SURVEYS_DIR = PROJECT_ROOT / "surveys"
 SURVEYS = {"known_person": "Known person", "unknown_person": "Unknown person"}
 QUESTIONS = {"q1": "1.", "q2": "2.", "age": "3."}  # answer column -> prefix of its header in the CSV
-QUESTION_LABELS = {"q1": "Q1: same person? (human judgement)", "q2": "Q2: would AI say same person?"}
+QUESTION_LABELS = {"q1": "Q1: same person? (human judgment)", "q2": "Q2: would AI say same person?"}
 LEVELS = (1, 2, 3)
 LEVEL_LABELS = {1: "1 definitely not", 2: "2", 3: "3 definitely yes"}
 AGE_ORDER = ("Below 20", "20 - 29", "30 - 39", "40 - 49", "50 or above")
@@ -164,7 +164,7 @@ def plot_responses(responses: dict, path: Path) -> None:
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(handles, labels, loc="lower center", ncol=3, frameon=False, fontsize=9)
     fig.tight_layout(rect=(0, 0.1, 1, 1))
-    fig.savefig(path, dpi=200)
+    fig.savefig(path, dpi=300)
     plt.close(fig)
     logger.info("Wrote %s", path)
 
