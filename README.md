@@ -14,20 +14,6 @@ pilot survey, most strangers also accepted them, while most people who knew the 
 
 ![The image grid shown in the unknown-person survey](surveys/images/unknown_person_grid.png)
 
-## Contents
-
-```
-src/                        all code (run the scripts from this folder)
-  face_eval/                shared package: detection, recognizers, metrics, plots, result files, CLI
-  CurricularFace/           official CurricularFace code (git submodule, MIT licence)
-  0_ ... 10_*.py            numbered scripts (see "Scripts")
-  requirements.txt          pinned Python packages
-models/                     empty model folders: download the weights into them (see "Models")
-data/                       empty dataset folders: put the images into them (see "Data")
-surveys/                    human survey exports (anonymous) and the unknown-person grid
-results/                    aggregated results of the study and the surveys (per-run results are not distributed)
-```
-
 ## Requirements
 
 - Linux with an NVIDIA GPU and CUDA for `onnxruntime-gpu` and PyTorch. Every script also runs on the CPU
