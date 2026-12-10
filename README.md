@@ -14,6 +14,8 @@ In short: Arc2Face turns one photo into images that every face recognition model
 but they are too uniform within a person and too alike across people to replace real photos. In an exploratory
 pilot survey, most strangers also accepted them, while most people who knew the person did not.
 
+![The image grid shown in the unknown-person survey](surveys/images/unknown_person_grid.png)
+
 ## Contents
 
 ```
