@@ -6,9 +6,7 @@ models and human observers.
 
 [Arc2Face](https://arc2face.github.io/) turns the ArcFace embedding of one photo into any number of
 photo-realistic images of the same person. This repository measures whether such images behave like real
-photographs of the person, for face recognition (FR) models and for people. It adds 13 Arc2Face images per
-identity to five face datasets, evaluates five FR models on the real images, the generated images and both
-together (75 all-pairs evaluations), and compares the models with two human surveys.
+photographs of the person, for face recognition (FR) models and for people.
 
 In short: Arc2Face turns one photo into images that every face recognition model accepts as the same person,
 but they are too uniform within a person and too alike across people to replace real photos. In an exploratory
