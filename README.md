@@ -187,6 +187,8 @@ figure (146 respondents), the unknown-person survey a person the respondents did
 Both asked the same questions on a 1–3 scale: whether the images show the same person, whether an AI
 face-recognition system would recognize them as the same person, and the respondent's age group.
 
+[Google Form 1](https://docs.google.com/forms/d/e/1FAIpQLSe7pWRLBg_28l3JfuUcVvKU9D0U_CekWg217-DGM1r4QOI2uw/viewform?usp=sharing&ouid=117851925304139165789) turns
+
 [Google Form 1]([https://arc2face.github.io/](https://docs.google.com/forms/d/e/1FAIpQLSe7pWRLBg_28l3JfuUcVvKU9D0U_CekWg217-DGM1r4QOI2uw/viewform?usp=sharing&ouid=117851925304139165789))
 Google Form 2:
 
